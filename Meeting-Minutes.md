@@ -57,3 +57,25 @@
 * Clarify everyone's roles
 * Clarify skeleton code being needed
 * Deciding on new revamp of repo and code
+## Meeting Notes
+* Discussed framework for project
+* User database will be created this week with springboot
+# Meeting 7 (06/07/22)
+## Members Present:
+* Mohammed
+* Bruno
+* Omar
+* Hilda
+* Kristina
+## Meeting Notes
+* Discussed how we will continue the project using java rather than python
+* Kristina is going to go over implementation over the next week
+* Clarification on everyone's responsibilities this week
+* Bruno, Mohammed, and Omar will upload to their branch
+# Meeting 7 (06/09/22)
+## Members Present:
+* ALL
+## Meeting Notes
+* Kristina provided a rough usecase diagram for assignment 3 
+* Used Miro whiteboard to create the usecase diagram
+* Double checked all functions were included in the diagram
