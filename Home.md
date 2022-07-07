@@ -110,7 +110,8 @@ As the project progresses, we can add functionality or detailing if possible, bu
 - Mohammed working on the back end to connect the add to favorites list to the database
 - Mohammed adding recipes on the recipes tab to the backend.
 
-
+7/7
+- Mohammed added security to backend for password
 
 
 
