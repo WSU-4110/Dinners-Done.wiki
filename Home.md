@@ -112,6 +112,7 @@ As the project progresses, we can add functionality or detailing if possible, bu
 
 7/7
 - Mohammed added security to backend for password
+- Hilda added security in the back end using Vue. 
 
 
 
