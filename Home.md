@@ -89,6 +89,28 @@ As the project progresses, we can add functionality or detailing if possible, bu
 - Mohammed created add favorites button
 - Mohammed created add to shopping list button
 - Mohammed added option numbers to add to shopping list
-- 
-- 
+
+6/20
+- Cody created recipe objects and the list of recipe objects.
+- Hilda added display link between the object list and the HTML page.
+- Mohammed made the favorites bar and options responsive.
+
+
+6/22
+- Omar worked on the shopping list.
+- Mohammed created add to shopping list button
+
+
+6/24
+- Kristina finalizing separation of prepared statements for the sub classes.
+
+
+7/1
+- Group discussed how we are going to connect our code together.
+- Mohammed working on the back end to connect the add to favorites list to the database
+- Mohammed adding recipes on the recipes tab to the backend.
+
+
+
+
 
