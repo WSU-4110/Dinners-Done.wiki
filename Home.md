@@ -117,6 +117,9 @@ As the project progresses, we can add functionality or detailing if possible, bu
 7/7
 - Mohammed added security to backend for password
 - Hilda added security in the back end using Vue. 
+- Mohammed worked on the back end and added favorites to function correctly and add the recipes that get added to favorites to add into an array.
+- Mohammed fixed code in recipes.html
+- Mohammed worked on styling the recipe page.
 
 
 
