@@ -163,3 +163,17 @@
 * Kristina obtained site info from classmate to access full IntelliJ software (can be used for project in meantime if it works)
 * Discussed recipe object and received clarification from Hilda as to exactly what she needs for active output to HTML pages
 * Cody taking on extra Sprint responsibility of creating that code Hilda needs
+# Meeting 16 (7/03/22)
+## Members Present
+* ALL
+## Meeting Notes
+* Cody uploaded new ProjectMain.Java to branch. It creates the recipe objects, shows how to output, and added a toString method if needed
+* Cody also included the Recipe Class he'd been altering for this to replace the current Recipe class
+* Kristina stated prepared statements completed for adding new recipes (minus links from HTML page and individual ingredients as they are not yet uploaded), adding new users, verifying users, and connecting to database
+* Kristina had been working on creating one pool of connections (written on notepad, so needs testing) to allow for quicker query results
+* Group agreed to only allow site access to users with accounts (force at sign in page)
+* Kristina provided link to a Java Servlet Social App using JSP as example/research for HTML pages to link to java code
+* Mohammed finished favorites tab on webpage; still not linked to backend 
+* Reaffirmed each member's chosen requirements for Sprint 2; Cody: Recipe Objects, list of objects, recipe database entries; Hilda: display link between the object list and the HTML page; Omar: Shopping List (class) with blank list of string for names and an array for the ingredients' totals; Kristina: connection pool to database (covers 2-3 NFR's), separation of prepared statements into "sub classes" that inherit from the main Servlet
+* Kristina asked Bruno if he'd still bring the extra laptop for her to use the next day
+ 
