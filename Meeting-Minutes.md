@@ -30,14 +30,16 @@
 * All added functional requirements
 * Kristina and Hilda added non-functional requirements
 * Kristina revised and fixed SRS sheet in the correct order
+* Kristina added requirement weights for each functional and non-functional requirement to aid in choosing those of most importance.
 * Mohammed filled out Functional Requirement templates
 # Meeting 5 (05/31/22)
 ## Members Present:
 * ALL
 ## Meeting Notes
 * Kristina did final editing on SRS assignment
+* Kristina added assignments on issues page as corresponded to Sprint 1 responsibilities 
 * Submission of SRS assignment submitted by Kristina
-* Mohammed added all Functional and Non-Functional requirements into issues on GitHub
+* Mohammed copied all Functional and Non-Functional requirements into issues on GitHub
 # Meeting 6 (06/01/22)
 ## Members Present:
 * Mohammed
@@ -72,10 +74,92 @@
 * Kristina is going to go over implementation over the next week
 * Clarification on everyone's responsibilities this week
 * Bruno, Mohammed, and Omar will upload to their branch
-# Meeting 7 (06/09/22)
+# Meeting 8 (06/08/22)
+## Members Present:
+* Kristina
+* Bruno
+* Omar
+* Mohammed
+## Meeting Notes
+* Bruno uploaded Recipe Entry Page to branch
+* Mohammed is fixing Sign-In page (says JavaScript still needs work), and deleting duplicate Create Account page
+* Mohammed sent photo of appearance of new Sign-In through WhatsApp
+* Omar uploaded the User backend to GitHub
+# Meeting 9 (06/09/22)
 ## Members Present:
 * ALL
 ## Meeting Notes
-* Kristina provided a rough usecase diagram for assignment 3 
+* Kristina provided a 2 usecase diagrams for assignment 3 
 * Used Miro whiteboard to create the usecase diagram
 * Double checked all functions were included in the diagram
+* Kristina submitted the finished diagram 
+* Discussed what each member was choosing for individual parts of assignment 3 (assures no duplicates)
+# Meeting 10 (06/13/22)
+## Members Present:
+* ALL
+## Meeting Notes
+* Discussed Presentation 2 requirements as given by instructor
+* Kristina noted recent changes to her branch and most recent integration of project parts
+* Kristina referenced note on upload as to what is needed from each before functionality can be added
+* Zip file of project and and video tutorials provided to create project from files
+* Any parts submitted by others were added to current project
+* Discussed order and presentation topics for live demo 
+* Sign-Up page was replaced by Add Recipe page, as there was already a Create Account page; they were renamed as well
+* Mohammed to add code to display "Hello [name]" on WelcomeServlet
+* Video Tutorial link added to WhatsApp to link to Apache Tomcat
+* Mohammed noted that createAccount function is not linked to any database; decided to show Servlet to display where that will fit into code when the db is created and pages are linked
+# Meeting 11 (06/17/22)
+## Members Present
+* ALL
+## Meeting Notes
+* Discussed need for user database in order to move forward
+* User database needs to be created so that it can link to recipes
+* Omar, Mohammed, and Cody planned meeting for Sunday, 6/19 to work on database finalization
+* Discussed what was ready: connections are established, statement queries are in the servlets, db connections are roughly pre-coded
+* Discussed what needs to be done: user db that fits MySQL, link input/output to HTML pages
+* Hilda pushed webpage code to GitHub and stated she needs a json array to display the recipe lists
+* Kristina shared link to PHP MySQL Select Data (W3Schools) as starting place to research outputting java code to webpage
+# Meeting 12 (6/19/22)
+## Members Present
+* ALL
+## Meeting Notes
+* Omar having difficulty linking to db
+* Firebase brought up again. Kristina against it because it's a noSQL, which can cause problems when data is entered that doesn't fit.
+* Mohammed asked for work; Kristina asked if he would work on adding to favorites or shopping list or displaying photos next to recipes
+* Cody to link user and recipe databases for Sprint 2
+* Bruno agreed to finish the recipe entry page items that weren't completed in Sprint 1 (any non-zero should cause an input on the query)
+* Hilda to decide how best to work output to HTML as she has done the most research on it
+* Kristina provided link for Hilda, Bruno on Preparing the Web Interface
+* Mohammed created boxes for adding a multiple of favorites (not connected to java code yet)
+* Kristina will make MySQL db for user according to Omar's work (issues uploading)
+* Mohammed created Add To Shopping List buttons; told it was still not linked to active code
+* Cody affirmed that the link from any user to recipe db will be an easy query once the user db is linked
+# Meeting 13 (6/21/22)
+## Members Present
+* ALL
+## Meeting Notes
+* Kristina informed group that laptop had died, to be sent to warranty department
+* Cody announced plan to add last 10 recipes to db over the weekend
+* Cody will set up db to interact with user table as well
+# Meeting 14 (6/24/22)
+* Omar will work on Shopping List (take recipe and add each ingredient's amount to list total, add its name to User Object to print)
+* Kristina informed group she was waiting on WSU to respond for access to a computer that would allow for uploading/downloading all necessary dependencies, components, databases, etc.
+* Class had midterm
+# Meeting 14 (6/25/22)
+## Members Present
+* ALL
+## Meeting Notes
+* Cody announced upload of 20 recipes in recipeDB to his branch
+* Cody uploaded a new ProjectMain file that shows all the data in recipe db; also all queries needed for user to favorite/unfavorite, add/delete new recipes, showing user his/her favorites, and how to search the db for a meal
+* All backend that has been created is ready, just needs testing when front end is linked to code
+* Group discussed assignment 4 personal choices so that there would be no duplicates
+# Meeting 15 (6/28/22)
+## Members Present
+* ALL
+## Meeting Notes
+* Kristina informed group that there is a new tech ticket at WSU for access to a computer that can function to create a new project so she can work actively
+* Kristina asked if anyone would be willing to test code on Eclipse if she wrote it on another IDE
+* Group agreed to meet after class to discuss some issues
+* Kristina obtained site info from classmate to access full IntelliJ software (can be used for project in meantime if it works)
+* Discussed recipe object and received clarification from Hilda as to exactly what she needs for active output to HTML pages
+* Cody taking on extra Sprint responsibility of creating that code Hilda needs
