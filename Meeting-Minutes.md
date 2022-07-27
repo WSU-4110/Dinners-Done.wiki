@@ -59,9 +59,6 @@
 * Clarify everyone's roles
 * Clarify skeleton code being needed
 * Deciding on new revamp of repo and code
-## Meeting Notes
-* Discussed framework for project
-* User database will be created this week with springboot
 # Meeting 8 (06/07/22)
 ## Members Present:
 * Mohammed
