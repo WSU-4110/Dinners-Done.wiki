@@ -23,22 +23,3 @@ Coding components:
     *decided on one set structural array that contains every possible item...this will make combining arrays into one "final" easiest to 
     implement within course timeline
 
-
-BELOW WILL BE A LIST OF MINUTES FROM MEETINGS
-    *Group decided that we will alternate responsibility of updating weekly Minutes
-
-5/17 -Projects announced and teams decided upon
-
--Each member of the group was asked to volunteer for a particular component of the project. These will provide the main functionality of the project. 
-As the project progresses, we can add functionality or detailing if possible, but primary objective is production of working, bug-free product. 
--Website structure (HTML/CSS)- HILDA QARDAGH (Kristina Karnick will provide past website and css project file to assist and expediate) 
--User sign-up/sign-in and database - OMAR GUDINO 
--Recipe database and eventual links to each - CODY SHEA 
--Additional recipe entry process and selection functionality - BRUNO MARTINS 
--Backend (arrays, functions, classes, etc.) and main debugging - MOHAMMED CHOKR, KRISTINA KARNICK 
-     **After-class discussions on basic structures and assignment of individual components that can be begun prior to completion of other parts of project
-
--Decided to have 1 PowerPoint begun and shared. Each member can add details to his/her own slide with details of duties and progress 
--As sprints progress, components that require more time/work than others can be re-addressed and jobs shared 
--Main functionality the primary goal of first sprint. Later sprints likely to be fine-tuning and perfecting; additional functionality or database entries if 
- time permits
