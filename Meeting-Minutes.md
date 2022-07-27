@@ -14,6 +14,8 @@
 ## Members Present:
 * ALL
 ## Meeting Notes
+* Submitted basic group details
+* Kristina completed preliminary class structure code and began working on the function for displaying/printing
 * Decided to have 1 PowerPoint begun and shared. Each member can add details to his/her own slide with details of duties and progress 
 * As sprints progress, components that require more time/work than others can be re-addressed and jobs shared 
 * Main functionality is the primary goal of the first sprint. Later sprints are likely to be fine-tuning and perfecting; additional functionality or database entries if time permits
@@ -31,7 +33,7 @@
 * Kristina and Hilda added non-functional requirements
 * Kristina revised and fixed SRS sheet in the correct order
 * Kristina added requirement weights for each functional and non-functional requirement to aid in choosing those of most importance.
-* Mohammed filled out Functional Requirement templates
+* Mohammed copied to Functional Requirement templates
 # Meeting 5 (05/31/22)
 ## Members Present:
 * ALL
@@ -58,7 +60,7 @@
 ## Meeting Notes
 * Clarify everyone's roles
 * Clarify skeleton code being needed
-* Deciding on new revamp of repo and code
+* Kristina worked on the Recipe list
 # Meeting 8 (06/07/22)
 ## Members Present:
 * Mohammed
@@ -91,6 +93,7 @@
 * Double checked all functions were included in the diagram
 * Kristina submitted the finished diagram 
 * Discussed what each member was choosing for individual parts of assignment 3 (assures no duplicates)
+* Kristina tested class functions and linked classes together where applicable
 # Meeting 11 (06/13/22)
 ## Members Present:
 * ALL
