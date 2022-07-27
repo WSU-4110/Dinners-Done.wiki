@@ -62,7 +62,7 @@
 ## Meeting Notes
 * Discussed framework for project
 * User database will be created this week with springboot
-# Meeting 7 (06/07/22)
+# Meeting 8 (06/07/22)
 ## Members Present:
 * Mohammed
 * Bruno
@@ -74,7 +74,7 @@
 * Kristina is going to go over implementation over the next week
 * Clarification on everyone's responsibilities this week
 * Bruno, Mohammed, and Omar will upload to their branch
-# Meeting 8 (06/08/22)
+# Meeting 9 (06/08/22)
 ## Members Present:
 * Kristina
 * Bruno
@@ -85,7 +85,7 @@
 * Mohammed is fixing Sign-In page (says JavaScript still needs work), and deleting duplicate Create Account page
 * Mohammed sent photo of appearance of new Sign-In through WhatsApp
 * Omar uploaded the User backend to GitHub
-# Meeting 9 (06/09/22)
+# Meeting 10 (06/09/22)
 ## Members Present:
 * ALL
 ## Meeting Notes
@@ -94,7 +94,7 @@
 * Double checked all functions were included in the diagram
 * Kristina submitted the finished diagram 
 * Discussed what each member was choosing for individual parts of assignment 3 (assures no duplicates)
-# Meeting 10 (06/13/22)
+# Meeting 11 (06/13/22)
 ## Members Present:
 * ALL
 ## Meeting Notes
@@ -108,7 +108,7 @@
 * Mohammed to add code to display "Hello [name]" on WelcomeServlet
 * Video Tutorial link added to WhatsApp to link to Apache Tomcat
 * Mohammed noted that createAccount function is not linked to any database; decided to show Servlet to display where that will fit into code when the db is created and pages are linked
-# Meeting 11 (06/17/22)
+# Meeting 12 (06/17/22)
 ## Members Present
 * ALL
 ## Meeting Notes
@@ -119,7 +119,7 @@
 * Discussed what needs to be done: user db that fits MySQL, link input/output to HTML pages
 * Hilda pushed webpage code to GitHub and stated she needs a json array to display the recipe lists
 * Kristina shared link to PHP MySQL Select Data (W3Schools) as starting place to research outputting java code to webpage
-# Meeting 12 (6/19/22)
+# Meeting 13 (6/19/22)
 ## Members Present
 * ALL
 ## Meeting Notes
@@ -134,18 +134,18 @@
 * Kristina will make MySQL db for user according to Omar's work (issues uploading)
 * Mohammed created Add To Shopping List buttons; told it was still not linked to active code
 * Cody affirmed that the link from any user to recipe db will be an easy query once the user db is linked
-# Meeting 13 (6/21/22)
+# Meeting 14 (6/21/22)
 ## Members Present
 * ALL
 ## Meeting Notes
 * Kristina informed group that laptop had died, to be sent to warranty department
 * Cody announced plan to add last 10 recipes to db over the weekend
 * Cody will set up db to interact with user table as well
-# Meeting 14 (6/24/22)
+# Meeting 15 (6/24/22)
 * Omar will work on Shopping List (take recipe and add each ingredient's amount to list total, add its name to User Object to print)
 * Kristina informed group she was waiting on WSU to respond for access to a computer that would allow for uploading/downloading all necessary dependencies, components, databases, etc.
 * Class had midterm
-# Meeting 14 (6/25/22)
+# Meeting 16 (6/25/22)
 ## Members Present
 * ALL
 ## Meeting Notes
@@ -153,7 +153,7 @@
 * Cody uploaded a new ProjectMain file that shows all the data in recipe db; also all queries needed for user to favorite/unfavorite, add/delete new recipes, showing user his/her favorites, and how to search the db for a meal
 * All backend that has been created is ready, just needs testing when front end is linked to code
 * Group discussed assignment 4 personal choices so that there would be no duplicates
-# Meeting 15 (6/28/22)
+# Meeting 17 (6/28/22)
 ## Members Present
 * ALL
 ## Meeting Notes
@@ -163,7 +163,7 @@
 * Kristina obtained site info from classmate to access full IntelliJ software (can be used for project in meantime if it works)
 * Discussed recipe object and received clarification from Hilda as to exactly what she needs for active output to HTML pages
 * Cody taking on extra Sprint responsibility of creating that code Hilda needs
-# Meeting 16 (7/03/22)
+# Meeting 18 (7/03/22)
 ## Members Present
 * ALL
 ## Meeting Notes
