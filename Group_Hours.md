@@ -10,9 +10,10 @@ supplied. This enables the user to make a quick trip to a supermarket to attain 
 Main functional components: 
 -Working website with internal links to other pages and external links to any recipes that are owned by another site (copywright therefore 
 protected) 
--User sign-up and sign-in process that saves selected recipes 
+-User sign-up and sign-in process that links recipes to each specific user 
 -Database of users 
 -Database of recipes that can be added to by user entries 
+-Favorites list to which users can add/delete
 
 Coding components: 
 -arrays required to hold ingredient list and main array to hold totals of all items from those selected
