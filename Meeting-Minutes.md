@@ -139,6 +139,8 @@
 * Cody announced plan to add last 10 recipes to db over the weekend
 * Cody will set up db to interact with user table as well
 # Meeting 15 (6/24/22)
+## Members Present
+* ALL
 * Omar will work on Shopping List (take recipe and add each ingredient's amount to list total, add its name to User Object to print)
 * Kristina informed group she was waiting on WSU to respond for access to a computer that would allow for uploading/downloading all necessary dependencies, components, databases, etc.
 * Class had midterm
@@ -173,4 +175,157 @@
 * Mohammed finished favorites tab on webpage; still not linked to backend 
 * Reaffirmed each member's chosen requirements for Sprint 2; Cody: Recipe Objects, list of objects, recipe database entries; Hilda: display link between the object list and the HTML page; Omar: Shopping List (class) with blank list of string for names and an array for the ingredients' totals; Kristina: connection pool to database (covers 2-3 NFR's), separation of prepared statements into "sub classes" that inherit from the main Servlet
 * Kristina asked Bruno if he'd still bring the extra laptop for her to use the next day
- 
+ # Meeting 19 (7/05/22)
+## Members Present
+* ALL
+## Meeting Notes
+* Bruno stuck at work; won't be at school, so can't bring laptop
+* Mohammed copied the ReadMe to the WIKI page
+* Mohammed added his week of the minutes
+* Mohammed added installation to WIKI
+* Discussed current status of each group member's work
+* Entire group met after lab session to discuss project. Importance of researching how to link the HTML pages to the java code was stressed.  
+* Cody verified he'd completed all Sprint requirements, as well as additional work to aid Hilda in HTML display (list of Recipe Objects)
+* Kristina going to try to set up a project on IntelliJ while waiting for laptop to be returned
+* Hilda will research PHP and JSon to decide how best to implement display effectively
+# Meeting 20 (7/07/22)
+## Members Present
+* Mohammed
+* Kristina
+* Omar
+## Meeting Notes
+* Kristina informed group her laptop was scheduled to be returned and delivered the following night.
+* Kristina asked Mohammed to add MySql to installation page
+* Mohammed reminded the group that we'd agreed on week 1 to rotate responsibility for the Minutes documentation
+* Mohammed reminded that we still need to connect the forgot password to the database
+* Kristina asked if anyone had connected the forgot password by sending an auto-email
+* Kristina offered to go back through all the functional code and change the names in the prepared statements as long as they were working
+* Mohammed having trouble connecting the favorites to all buttons; only catching 1 click
+* Kristina offered to meet Mohammed that night on Discord call
+* (Later that night) Mohammed added JavaScript to Favorites that creates an array (not linked to java)
+# Meeting 21 (7/09/22)
+## Members Present
+* ALL
+## Meeting Notes
+* Omar confirmed he'd published the Grocery List code for Sprint 2 to his branch
+* Bruno stated he'd be pushing his code later in the day
+# Meeting 22 (7/10/22)
+## Members Present
+* ALL
+## Meeting Notes
+* Kristina informed everyone she'd received her laptop
+* Kristina fixed connections to database; created new database tables for User and Recipe (using Cody's work) and a table that links each user to whichever recipes he/she adds to favorites and any he/she adds
+* Kristina re-configured the connections to work as a data source pool; this will allow for faster responses from queries, no lag, better security provided by the DBMS
+* Kristina asked for group meeting so she could explain to the group how to set it up
+* Mohammed asked if it was going to connect to whole website
+* Kristina noted that as long as the front end is connected to our java code, the backend is all functioning
+* Kristina noted that no one had researched the redirect for a user without an account
+* Mohammed verified that Favorites tab only adds, doesn't remove
+* Kristina added a redirect so the webpage opens on the sign-in page with no tabs. This requires a valid sign in to navigate through the site. Upon validating the user, it will redirect to the "home" page.
+* Creation of redirect allows for a unique session to be created for each logged in user. This will act as the user object for every database query required during that user's session.
+# Meeting 23 (7/12/22)
+## Members Present
+* Cody
+* Mohammed
+* Kristina
+## Meeting Notes
+* Mohammed adding delete to the favorites button ability
+* Cody proposed Thursday meeting to discuss how to wrap the project up
+* Cody noted that we still have to integrate all the HTML pages as they are not linked to our java code
+* Concerns among some group members that we will not be able to finish at current rate of completion
+# Meeting 24 (7/14/22)
+## Members Present
+* ALL
+## Meeting Notes
+* Clarification discussed as to which group members are supposed to be finishing which parts
+* HTML, CSS, and JavaScript functioning alone; all backend functioning alone; no one has been researching how to link the HTML pages to the backend
+* Clarification as to what a database is (a source of information)
+* Sample GitHub project links provided to group to view examples of linking the HTML pages
+# Meeting 25 (7/14/22) via Zoom later same day
+## Members Present
+* ALL
+## Meeting Notes
+* No one had been researching how to link HTML or JavaScript to backend
+* Hilda offered to change the entire project to JavaScript
+* Bruno suggested changing to Python, but it was voted down
+* No one had a good knowledge of how the JavaScript or Vue.js, but those who'd already done most backend agreed to start researching it in order to move forward
+* Hilda stated she'd be done by Saturday
+* Kristina suggested another group meeting on Sunday in case we had to re-address issues with linking
+* Group agreed on Sunday evening meeting
+# Meeting 26 (7/16/22)
+## Members Present
+* Cody
+* Kristina
+* Mohammed
+## Meeting Notes
+* Briefly discussed testing framework for final lab assignment
+* Group members present agreed to use Junit5
+* Cody announced he'd do his test on the RecipeEntryServlet class, as he'd worked on that for the previous assignment
+* Reminder that each member had to test different functions
+# Meeting 27 (7/17/22)
+## Members Present
+* ALL
+## Meeting Notes
+* Hilda announced she couldn't meet that night
+* Hilda briefed group on work she'd done: sign up creates a user in firebase; checks credentials when user attempts login; successful login creates user object
+* Code had to be completely recreated as it was now in JavaScript
+# Meeting 28 (7/18/22)
+## Members Present
+* ALL
+## Meeting Notes
+* Mohammed made announcement that there would be a group meeting at 8.
+* Kristina had to work so informed that she could not attend; asked if someone would record the meeting and send it to her
+* Hilda asked group to create a firebase account prior to meeting and send her the user email
+* Hilda asked group to install nodejs (LTS) prior to meeting as well
+* Hilda uploaded her new code to her branch in GitHub
+* Hilda provided instructions for the group members to clone the branch through the use of the powershell, and all instructions for steps following (including the app key and all commands)
+* Hilda added all instructions to the ReadMe file on her branch
+* Hilda informed group that she'd used Vuejs (the frontend js library), firebase, Vuex (Vuejs state management to save user sessions), vueFire (Vuejs firebase connector), and vueRouter (to create routes)
+* Omar created a ZOOM link for troubleshooting issues that were occuring with attempting to access project
+* Omar sent Kristina the ZOOM recording
+# Meeting 29 (7/19/22)
+## Members Present
+* ALL
+## Meeting Notes
+* Cody added 12 recipes to new database (in rows of 3 on new db); fixed format; made hyperlinks clickable; created collection of ingredients in firebase
+* Work needed on frontend for recipes with fewer ingredients
+* Kristina's laptop fried - AGAIN - sending back to repair company through manufacturer
+* Hilda will do frontend touchups when everyone completed his/her part of new project
+# Meeting 30 (7/24/22)
+## Members Present
+* Cody
+* Hilda
+* Mohammed
+* Bruno
+## Meeting Notes
+* Group will be ready to present on Tuesday as long as everyone finishes his/her requirements and tests it all
+# Meeting 31 (7/25/22)
+## Members Present
+* Hilda
+* Cody
+* Bruno
+* Omar
+* Mohammed
+## Meeting Notes
+* Hilda attempted to check Bruno's code as it wasn't functioning within the project
+* Omar to merge Shopping List to Main by tonight
+* Hilda has done some minor changes to CSS
+* Omar trying to help Bruno fix code
+* Omar sent video to group of functional Shopping List
+* Kristina updated Minutes that had not been added
+* Kristina added documentation to all 3 Sprints
+* Group agreed to meet before class
+# Meeting 32 (7/26/22)
+## Members Present
+* ALL
+## Meeting Notes 
+* Hilda fixed Bruno's code 
+* Omar updated Favorites and merged the code
+* Recipe Entry not saved to favorites list
+* Kristina updated 
+* Group discussed presentation
+* Kristina was able to view new project functionality
+* FINAL PRESENTATION 
+* Discussion of documentation due next day. Kristina offered to finish minutes because of lack of access to any computer that can create a project again.
+* Hilda offered to fix and update the Installation.md file as Kristina didn't have knowledge of what each person had needed to change over last week
+* Kristina finished the rest of the documentation due on 7/27/22
