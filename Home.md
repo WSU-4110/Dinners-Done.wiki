@@ -42,17 +42,3 @@ As the project progresses, we can add functionality or detailing if possible, bu
 -As sprints progress, components that require more time/work than others can be re-addressed and jobs shared 
 -Main functionality the primary goal of first sprint. Later sprints likely to be fine-tuning and perfecting; additional functionality or database entries if 
  time permits
-
-7/5
-- Hilda fixed sign up in a more advanced way.
-- Hilda 
-
-7/7
-- Mohammed added security to backend for password
-- Hilda added security in the back end using Vue. 
-- Mohammed worked on the back end and added favorites to function correctly and add the recipes that get added to favorites to add into an array.
-- Mohammed fixed code in recipes.html
-- Mohammed worked on styling the recipe page.
-
-
-
