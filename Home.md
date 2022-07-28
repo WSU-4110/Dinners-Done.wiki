@@ -1,5 +1,5 @@
 # Dinners-Done
-##CSC4110 Semester project (S/S 2022)
+## CSC4110 Semester project (S/S 2022)
 
 
 The overall concept for this project is utility. A website is created on which recipes are stored in a database. Users can sign into accounts and choose any number of 
